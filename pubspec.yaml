@@ -1,0 +1,34 @@
+name: myfirstflutterproject
+description: A new Flutter project.
+
+publish_to: 'none' # Remove this line if publishing to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: ^3.6.3
+  video_player: ^2.10.0   # <-- This will be added automatically if you run "flutter pub add video_player"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    
+    - assets/videos/whatsapp.mp4
+    - assets/videos/phonepay.mp4
+    - assets/videos/youtube.mp4
+    - assets/videos/google.mp4
+    - assets/videos/maps.mp4
+    - assets/videos/ppay balance.mp4
+    - assets/videos/scan&pay.mp4
+
+    # ...other videos

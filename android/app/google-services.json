@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "223232103977",
+    "project_id": "digital-literacy-e9be1",
+    "storage_bucket": "digital-literacy-e9be1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:223232103977:android:1caaebf7894871e9ecee38",
+        "android_client_info": {
+          "package_name": "com.example.myfirstflutterproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANkT-TV4rhoj0Z4Vr5ller3zFBlr4pMVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
